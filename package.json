@@ -1,0 +1,11 @@
+{
+  "name": "sheet-lamp-lab",
+  "description": "A lamp wall that places harbors on a world sheet.",
+  "version": "2.0.2",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  }
+}
