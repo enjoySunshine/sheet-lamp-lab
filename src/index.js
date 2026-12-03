@@ -160,3 +160,16 @@ export class SphericalMercator {
         return bounds;
     }
 }
+
+// 灯墙底图层：在 SphericalMercator 之上登记港口 / 船只 / 瓦块档位，
+// 并保留整数档与小数档、180° 两版与顶边裁剪等全部落点。
+export {
+    WALL_ENTITIES,
+    LampWall,
+    buildLampWall,
+    rawPixel,
+    clipToWall,
+    round4,
+    fixed4,
+} from "./lamp-wall.js";
+export { renderLampWallSvg, renderLampWallHtml } from "./lamp-wall-view.js";

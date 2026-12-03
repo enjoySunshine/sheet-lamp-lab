@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "project": "sheet-lamp-lab",
+    "artifact": "lamp-wall",
+    "projection": "Spherical Mercator (EPSG:3857 / 900913)",
+    "tileSize": 256,
+    "largeTileSize": 512,
+    "worldWidthZ5": 8192,
+    "worldWidthZ3": 2048
+  },
+  "harbors": [
+    {
+      "id": "west",
+      "name": "西港",
+      "lon": -122.4,
+      "lat": 37.8
+    },
+    {
+      "id": "east",
+      "name": "东港",
+      "lon": 139.7,
+      "lat": 35.6
+    },
+    {
+      "id": "south",
+      "name": "南港",
+      "lon": 18.5,
+      "lat": -33.9
+    }
+  ],
+  "tiers": {
+    "z5Integer": {
+      "id": "z5-integer-256",
+      "label": "缩放 5 · 256px · 整数格子",
+      "zoom": 5,
+      "tileSize": 256,
+      "worldSize": 8192,
+      "rounding": "round",
+      "lamps": [
+        {
+          "id": "west",
+          "name": "西港",
+          "lon": -122.4,
+          "lat": 37.8,
+          "zoom": 5,
+          "tileSize": 256,
+          "px": [
+            1311,
+            3166
+          ],
+          "tile": {
+            "xyz": [
+              5,
+              12
+            ],
+            "tms": [
+              5,
+              19
+            ]
+          },
+          "rawBeforeRound": [
+            1310.72,
+            3165.656785
+          ],
+          "rawBeforeRound4": [
+            "1310.7200",
+            "3165.6568"
+          ],
+          "inverse": [
+            -122.387695,
+            37.788081
+          ],
+          "inverse4": [
+            -122.3877,
+            37.7881
+          ],
+          "drift4": [
+            0.0123,
+            -0.0119
+          ]
+        },
+        {
+          "id": "east",
+          "name": "东港",
+          "lon": 139.7,
+          "lat": 35.6,
+          "zoom": 5,
+          "tileSize": 256,
+          "px": [
+            7275,
+            3228
+          ],
+          "tile": {
+            "xyz": [
+              28,
+              12
+            ],
+            "tms": [
+              28,
+              19
+            ]
+          },
+          "rawBeforeRound": [
+            7274.951111,
+            3228.104076
+          ],
+          "rawBeforeRound4": [
+            "7274.9511",
+            "3228.1041"
+          ],
+          "inverse": [
+            139.702148,
+            35.603719
+          ],
+          "inverse4": [
+            139.7021,
+            35.6037
+          ],
+          "drift4": [
+            0.0021,
+            0.0037
+          ]
+        },
+        {
+          "id": "south",
+          "name": "南港",
+          "lon": 18.5,
+          "lat": -33.9,
+          "zoom": 5,
+          "tileSize": 256,
+          "px": [
+            4517,
+            4917
+          ],
+          "tile": {
+            "xyz": [
+              17,
+              19
+            ],
+            "tms": [
+              17,
+              12
+            ]
+          },
+          "rawBeforeRound": [
+            4516.977778,
+            4916.810944
+          ],
+          "rawBeforeRound4": [
+            "4516.9778",
+            "4916.8109"
+          ],
+          "inverse": [
+            18.500977,
+            -33.906896
+          ],
+          "inverse4": [
+            18.501,
+            -33.9069
+          ],
+          "drift4": [
+            0.001,
+            -0.0069
+          ]
+        }
+      ]
+    },
+    "z55Fractional": {
+      "id": "z5.5-fractional-256",
+      "label": "缩放 5.5 · 256px · 小数格子",
+      "zoom": 5.5,
+      "tileSize": 256,
+      "worldSize": 11585.237502960394,
+      "rounding": "decimal",
+      "lamps": [
+        {
+          "id": "east",
+          "name": "东港",
+          "lon": 139.7,
+          "lat": 35.6,
+          "zoom": 5.5,
+          "tileSize": 256,
+          "px": [
+            10288.334527,
+            4565.228565
+          ],
+          "px4": [
+            10288.3345,
+            4565.2286
+          ],
+          "pxText": [
+            "10288.3345",
+            "4565.2286"
+          ],
+          "inverse": [
+            139.7,
+            35.6
+          ],
+          "inverseExact": true
+        },
+        {
+          "id": "west",
+          "name": "西港",
+          "lon": -122.4,
+          "lat": 37.8,
+          "zoom": 5.5,
+          "tileSize": 256,
+          "px": [
+            1853.638,
+            4476.91476
+          ],
+          "px4": [
+            1853.638,
+            4476.9148
+          ],
+          "pxText": [
+            "1853.6380",
+            "4476.9148"
+          ],
+          "inverse": [
+            -122.4,
+            37.8
+          ],
+          "inverseExact": true
+        }
+      ]
+    },
+    "z3Normal": {
+      "id": "z3-normal-256",
+      "label": "缩放 3 · 普通灯墙 · 180° 截断",
+      "zoom": 3,
+      "tileSize": 256,
+      "worldSize": 2048,
+      "antimeridian": false,
+      "ships": [
+        {
+          "id": "ship-190",
+          "name": "越界船甲",
+          "lon": 190,
+          "lat": 12,
+          "zoom": 3,
+          "px": [
+            2048,
+            955
+          ],
+          "roundedUnclamped": [
+            2105,
+            955
+          ],
+          "clampedAtWorldEdge": true,
+          "inverse": [
+            180,
+            12.039321
+          ],
+          "inverse4": [
+            180,
+            12.0393
+          ]
+        },
+        {
+          "id": "ship-210",
+          "name": "越界船乙",
+          "lon": 210,
+          "lat": -8,
+          "zoom": 3,
+          "px": [
+            2048,
+            1070
+          ],
+          "roundedUnclamped": [
+            2219,
+            1070
+          ],
+          "clampedAtWorldEdge": true,
+          "inverse": [
+            180,
+            -8.05923
+          ],
+          "inverse4": [
+            180,
+            -8.0592
+          ]
+        }
+      ]
+    },
+    "z3Continue": {
+      "id": "z3-continue-256",
+      "label": "缩放 3 · 跨 180 继续右铺",
+      "zoom": 3,
+      "tileSize": 256,
+      "worldSize": 2048,
+      "antimeridian": true,
+      "expansion": 2,
+      "clampWidth": 4096,
+      "ships": [
+        {
+          "id": "ship-190",
+          "name": "越界船甲",
+          "lon": 190,
+          "lat": 12,
+          "zoom": 3,
+          "antimeridian": true,
+          "px": [
+            2105,
+            955
+          ],
+          "overshoot": 57
+        },
+        {
+          "id": "ship-210",
+          "name": "越界船乙",
+          "lon": 210,
+          "lat": -8,
+          "zoom": 3,
+          "antimeridian": true,
+          "px": [
+            2219,
+            1070
+          ],
+          "overshoot": 171
+        }
+      ]
+    },
+    "northCape": {
+      "northCape": {
+        "lon": 10,
+        "lat": 89,
+        "zoom": 3,
+        "tileSize": 256,
+        "rounding": "round",
+        "px": [
+          1081,
+          -521
+        ],
+        "x": 1081,
+        "y": -521,
+        "clip": {
+          "width": 2048,
+          "height": 2048,
+          "overflow": {
+            "top": 521,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "clippedEdges": [
+            "top"
+          ],
+          "onWall": false,
+          "drawX": 1081,
+          "drawY": 0
+        },
+        "inverseOfRounded": [
+          10.019531,
+          88.998651
+        ]
+      },
+      "pole": {
+        "lon": 10,
+        "lat": 90,
+        "zoom": 3,
+        "tileSize": 256,
+        "rounding": "round",
+        "px": [
+          1081,
+          -590
+        ],
+        "x": 1081,
+        "y": -590,
+        "clip": {
+          "width": 2048,
+          "height": 2048,
+          "overflow": {
+            "top": 590,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          },
+          "clippedEdges": [
+            "top"
+          ],
+          "onWall": false,
+          "drawX": 1081,
+          "drawY": 0
+        },
+        "inverse": [
+          10.019531,
+          89.189685
+        ],
+        "inverse4": [
+          10.0195,
+          89.1897
+        ]
+      },
+      "rule": "负 y 不回填空 0；落点保留 -521，绘制时由灯墙顶边裁剪，画出顶边外面即停。"
+    },
+    "wall512Z5": {
+      "tileSize": 512,
+      "zoom": 5,
+      "worldSize": 16384,
+      "west": {
+        "px": [
+          2621,
+          6331
+        ],
+        "rawBeforeRound": [
+          2621.44,
+          6331.313571
+        ],
+        "rawText": [
+          "2621.4400",
+          "6331.3136"
+        ],
+        "naiveRounded256Doubled": [
+          2622,
+          6332
+        ],
+        "directVsNaive": [
+          -1,
+          -1
+        ],
+        "rule": "先在 256 档收成 1311/3166 再乘 2 会得到 2622/6332；512 档直接投影是 2621/6331，两轴都少 1。"
+      }
+    },
+    "tiles": {
+      "sampleTile": {
+        "col": 6,
+        "row": 9,
+        "zoom": 5,
+        "xyz": {
+          "bbox": [
+            -112.5,
+            55.776573,
+            -101.25,
+            61.606396
+          ],
+          "bbox4": [
+            -112.5,
+            55.7766,
+            -101.25,
+            61.6064
+          ]
+        },
+        "tms": {
+          "row": 22,
+          "bbox": [
+            -112.5,
+            -61.606396,
+            -101.25,
+            -55.776573
+          ],
+          "bbox4": [
+            -112.5,
+            -61.6064,
+            -101.25,
+            -55.7766
+          ]
+        }
+      },
+      "sea": {
+        "bbox": [
+          -10,
+          20,
+          15,
+          48
+        ],
+        "zoom4": {
+          "xyz": {
+            "minX": 7,
+            "minY": 5,
+            "maxX": 8,
+            "maxY": 7
+          },
+          "tms": {
+            "minX": 7,
+            "minY": 8,
+            "maxX": 8,
+            "maxY": 10
+          }
+        },
+        "zoom5": {
+          "xyz": {
+            "minX": 15,
+            "minY": 11,
+            "maxX": 17,
+            "maxY": 14
+          },
+          "tms": {
+            "minX": 15,
+            "minY": 17,
+            "maxX": 17,
+            "maxY": 20
+          }
+        }
+      }
+    },
+    "meters": {
+      "northCape": {
+        "xy": [
+          1113194.9079,
+          20037508.3428
+        ],
+        "text": [
+          "1113194.9079",
+          "20037508.3428"
+        ]
+      },
+      "west": {
+        "xy": [
+          -13625505.6731,
+          4551210.9197
+        ],
+        "text": [
+          "-13625505.6731",
+          "4551210.9197"
+        ],
+        "backToLonLat": [
+          -122.4,
+          37.8
+        ]
+      }
+    }
+  }
+}
